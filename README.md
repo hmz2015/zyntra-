@@ -1,0 +1,2 @@
+# zyntra-
+une ia intellignete 
